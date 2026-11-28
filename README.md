@@ -8,7 +8,7 @@
 
 ## 🌿 Projects:
 
-🕰️ [Cozy Clock](https://sugarandqueries.github.io/REPO-NAME/): a cozy desk clock with a focus timer, tasks and notes
+🕰️ [Cozy Clock](https://sugarandqueries.github.io/Cozy-Clock/): a cozy desk clock with a focus timer, tasks and notes
 
 ⚔️ [Prime Set Price Checker](https://github.com/sugarandqueries/Prime-Set-Price-Checker): nightly Warframe Prime set prices for a "space-ninja stonks" dashboard (archived)
 
